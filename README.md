@@ -1,16 +1,16 @@
-## Hi there 👋
+### Cayla Ridley
 
-<!--
-**Caylaridley/Caylaridley** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Growth lead who builds her own tools. Atlanta, open to relocating.
 
-Here are some ideas to get you started:
+I run creator and affiliate programs measured on revenue per dollar (one returned 13.5x on commission), and I build the systems behind them myself.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I'm building** (private, by design)
+
+- **DiscoCollabs**: a Shopify app for creator programs. Heading to App Store review.
+- **Candle Quest**: a 30K-parameter transformer that learned what markets will and won't tell you. [Model card](https://huggingface.co/PardonMyAi/candle-quest)
+- **An MCP server** that lets an AI assistant run a creator's brand deals.
+- **A creator Discord bot**, an outreach engine, a made-to-order queue app, and two iOS games.
+
+The code stays private. The results are public, and the rest is a conversation.
+
+[LinkedIn](https://www.linkedin.com/in/caylaridley/) · [X](https://x.com/FatalxFoxx) · [quorra.agency](https://quorra.agency) · [How I think about markets](https://quorra.agency/insights/candle-quest-ai-trading-model-prediction-markets.html)
